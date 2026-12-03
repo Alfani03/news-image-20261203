@@ -1,8 +1,8 @@
 # The World in One Day — 3 December 2026
 
-![make.fun](https://make.fun/badge/news-image-20261203.svg)
-![Rank](https://make.fun/badge/news-image-20261203/Alfani03/news-image-20261203/rank.svg)
-![Reward](https://make.fun/badge/news-image-20261203/Alfani03/news-image-20261203/reward.svg)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Alfani03/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Alfani03/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 One image summing up the world's news of Thursday 3 December 2026:
 Russian strikes kill at least 25 across Ukraine and damage the German
@@ -14,7 +14,7 @@ Indonesia; and Nvidia chief Jensen Huang faces the US Senate over
 AI chips reaching China. Also: a record storm floods Southern
 California.
 
-See the bounty: https://make.fun/bounty/news-image-20261203
+See the bounty: [news-image-20261203 on make.fun](https://make.fun/bounty/news-image-20261203)
 
 ## Run
 
